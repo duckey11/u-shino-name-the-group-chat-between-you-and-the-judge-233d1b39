@@ -15,10 +15,10 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     if created:
         os.chmod(out_dir, 0o755)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
+    entry_path = os.path.join(out_dir, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY)
-    os.chmod(path, 0o644)
+    os.chmod(entry_path, 0o644)
 
 
 if __name__ == "__main__":
